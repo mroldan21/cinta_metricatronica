@@ -1,0 +1,31 @@
+name: cinta_metricatronica
+description: Aplicación para recepción de datos ESP32 Bluetooth cinta_metricatronica
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+  flutter: ">=2.5.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Use a stable published version compatible with pub (downgraded from ^1.1.7)
+  # flutter_bluetooth_serial: ^0.4.0
+  flutter_reactive_ble: ^5.2.0  # ← AÑADIR ESTA ALTERNATIVA MÁS ACTUALIZADA
+  provider: ^6.0.5
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  intl: ^0.18.1
+  flutter_tts: ^3.8.3  # ← NUEVA DEPENDENCIA TTS
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
